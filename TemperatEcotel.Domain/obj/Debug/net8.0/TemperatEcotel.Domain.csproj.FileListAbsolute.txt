@@ -1,0 +1,12 @@
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\bin\Debug\net8.0\TemperatEcotel.Domain.deps.json
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\bin\Debug\net8.0\TemperatEcotel.Domain.dll
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\bin\Debug\net8.0\TemperatEcotel.Domain.pdb
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\obj\Debug\net8.0\TemperatEcotel.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\obj\Debug\net8.0\TemperatEcotel.Domain.AssemblyInfoInputs.cache
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\obj\Debug\net8.0\TemperatEcotel.Domain.AssemblyInfo.cs
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\obj\Debug\net8.0\TemperatEcotel.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\obj\Debug\net8.0\TemperatEcotel.Domain.sourcelink.json
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\obj\Debug\net8.0\TemperatEcotel.Domain.dll
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\obj\Debug\net8.0\refint\TemperatEcotel.Domain.dll
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\obj\Debug\net8.0\TemperatEcotel.Domain.pdb
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Domain\obj\Debug\net8.0\ref\TemperatEcotel.Domain.dll

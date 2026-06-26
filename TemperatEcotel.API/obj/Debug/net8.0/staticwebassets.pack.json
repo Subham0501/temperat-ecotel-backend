@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Dell\\OneDrive\\Desktop\\Temperat Ecotel\\Backend\\TemperatEcotel.API\\wwwroot\\uploads\\rooms\\.gitkeep",
+      "PackagePath": "staticwebassets\\uploads\\rooms\\.gitkeep"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.TemperatEcotel.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.TemperatEcotel.API.props",
+      "PackagePath": "build\\TemperatEcotel.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.TemperatEcotel.API.props",
+      "PackagePath": "buildMultiTargeting\\TemperatEcotel.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.TemperatEcotel.API.props",
+      "PackagePath": "buildTransitive\\TemperatEcotel.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

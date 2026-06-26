@@ -1,0 +1,16 @@
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\bin\Debug\net8.0\TemperatEcotel.Application.deps.json
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\bin\Debug\net8.0\TemperatEcotel.Application.dll
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\bin\Debug\net8.0\TemperatEcotel.Application.pdb
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\bin\Debug\net8.0\TemperatEcotel.Domain.dll
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\bin\Debug\net8.0\TemperatEcotel.Domain.pdb
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\TemperatEcotel.Application.csproj.AssemblyReference.cache
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\TemperatEcotel.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\TemperatEcotel.Application.AssemblyInfoInputs.cache
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\TemperatEcotel.Application.AssemblyInfo.cs
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\TemperatEcotel.Application.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\TemperatEcotel.Application.sourcelink.json
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\Temperat.AF585C7B.Up2Date
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\TemperatEcotel.Application.dll
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\refint\TemperatEcotel.Application.dll
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\TemperatEcotel.Application.pdb
+C:\Users\Dell\OneDrive\Desktop\Temperat Ecotel\Backend\TemperatEcotel.Application\obj\Debug\net8.0\ref\TemperatEcotel.Application.dll

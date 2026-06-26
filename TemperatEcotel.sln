@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemperatEcotel.Domain", "TemperatEcotel.Domain\TemperatEcotel.Domain.csproj", "{B5CBA55F-A167-4814-AC8B-7F5A4C625F37}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemperatEcotel.Application", "TemperatEcotel.Application\TemperatEcotel.Application.csproj", "{C2C2D0FB-E9BF-432F-A2DC-5E5DB2138D69}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemperatEcotel.Infrastructure", "TemperatEcotel.Infrastructure\TemperatEcotel.Infrastructure.csproj", "{B094E62A-3AD6-48D7-B1D4-D7E472BE158A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemperatEcotel.API", "TemperatEcotel.API\TemperatEcotel.API.csproj", "{653F2549-36A0-4F61-92BA-91C2E449F750}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B5CBA55F-A167-4814-AC8B-7F5A4C625F37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5CBA55F-A167-4814-AC8B-7F5A4C625F37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5CBA55F-A167-4814-AC8B-7F5A4C625F37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5CBA55F-A167-4814-AC8B-7F5A4C625F37}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2C2D0FB-E9BF-432F-A2DC-5E5DB2138D69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2C2D0FB-E9BF-432F-A2DC-5E5DB2138D69}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2C2D0FB-E9BF-432F-A2DC-5E5DB2138D69}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2C2D0FB-E9BF-432F-A2DC-5E5DB2138D69}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B094E62A-3AD6-48D7-B1D4-D7E472BE158A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B094E62A-3AD6-48D7-B1D4-D7E472BE158A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B094E62A-3AD6-48D7-B1D4-D7E472BE158A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B094E62A-3AD6-48D7-B1D4-D7E472BE158A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{653F2549-36A0-4F61-92BA-91C2E449F750}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{653F2549-36A0-4F61-92BA-91C2E449F750}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{653F2549-36A0-4F61-92BA-91C2E449F750}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{653F2549-36A0-4F61-92BA-91C2E449F750}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

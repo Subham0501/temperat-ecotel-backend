@@ -1,0 +1,12 @@
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/bin/Release/net8.0/TemperatEcotel.Domain.deps.json
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/bin/Release/net8.0/TemperatEcotel.Domain.dll
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/bin/Release/net8.0/TemperatEcotel.Domain.pdb
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/obj/Release/net8.0/TemperatEcotel.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/obj/Release/net8.0/TemperatEcotel.Domain.AssemblyInfoInputs.cache
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/obj/Release/net8.0/TemperatEcotel.Domain.AssemblyInfo.cs
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/obj/Release/net8.0/TemperatEcotel.Domain.csproj.CoreCompileInputs.cache
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/obj/Release/net8.0/TemperatEcotel.Domain.sourcelink.json
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/obj/Release/net8.0/TemperatEcotel.Domain.dll
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/obj/Release/net8.0/refint/TemperatEcotel.Domain.dll
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/obj/Release/net8.0/TemperatEcotel.Domain.pdb
+/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/obj/Release/net8.0/ref/TemperatEcotel.Domain.dll

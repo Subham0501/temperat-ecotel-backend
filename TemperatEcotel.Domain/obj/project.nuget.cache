@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Viu8NbvQJ90=",
+  "success": true,
+  "projectFilePath": "/Users/subhampudasaini/Downloads/Temperat Ecotel/Backend/TemperatEcotel.Domain/TemperatEcotel.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/subhampudasaini/.nuget/packages/microsoft.netcore.app.ref/8.0.22/microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/subhampudasaini/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.22/microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
